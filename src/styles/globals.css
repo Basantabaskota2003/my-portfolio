@@ -867,6 +867,12 @@ footer .row .row a {
     right: 0;
   }
   .floating .row {
+    grid-row: 3;
+    justify-content: center;
+    margin: 0 0 22px;
+    gap: 12px;
+  }
+  .intro a {
     display: none;
   }
   .actions {

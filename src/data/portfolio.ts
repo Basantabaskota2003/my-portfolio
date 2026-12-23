@@ -23,7 +23,7 @@ export const profile = {
     "I enjoy turning ideas into clean, responsive and meaningful digital experiences.",
   bio: "I'm a frontend developer from Nepal who enjoys building clean, responsive and user-friendly websites. I love exploring new technologies, improving my development skills and turning creative ideas into working digital experiences.",
   github: "https://github.com/Basantabaskota2003",
-  linkedin: "",
+  linkedin: "https://www.linkedin.com/in/basanta-baskota-483358391/",
   instagram: "",
   facebook: "",
   portrait: "",

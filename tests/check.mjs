@@ -15,6 +15,14 @@ try {
   for (const width of [320, 375, 390, 430, 768, 1024, 1440, 1920]) {
     await page.setViewportSize({ width, height: 850 });
     await page.evaluate(() => document.fonts.ready);
+    for (const section of ["#home", "#contact", "footer"]) {
+      const link = $(section + ' a[aria-label="LinkedIn"]');
+      assert(await link.isVisible(), section + " LinkedIn at " + width);
+      assert.equal(
+        await link.getAttribute("href"),
+        "https://www.linkedin.com/in/basanta-baskota-483358391/",
+      );
+    }
     assert.equal(
       await page.evaluate(() => document.documentElement.scrollWidth),
       width,
