@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 420">
+<title>BB placeholder illustration</title>
+<defs>
+<linearGradient id="s" x2=".85" y2="1"><stop stop-color="#383838"/><stop offset=".7" stop-color="#111"/></linearGradient>
+<g id="ear" stroke="#101010" stroke-width="5"><rect x="111" y="128" width="46" height="83" rx="22" fill="#343434"/><rect x="121" y="119" width="33" height="98" rx="16" fill="#171717"/><path d="M129 133v58" stroke="#999" stroke-width="3" stroke-linecap="round"/></g>
+</defs>
+<g stroke="#101010" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+<path fill="url(#s)" d="M27 423l20-77q8-36 47-51l42-18q-33-43 34-65h122q67 22 34 65l42 18q39 15 47 51l20 77"/>
+<path fill="#0c0c0c" d="M128 251q49-42 198 0l-90 76z"/>
+<path fill="#fff" d="M192 213v53l41 39 42-39v-60"/>
+<path d="M192 216v45q43 28 83-11v-38" />
+<g transform="rotate(-6 230 150)">
+<path fill="white" d="M141 132q-1-94 95-91 95 1 85 99l-7 56q-4 33-62 59-18 8-39-1-58-29-63-68z"/>
+<path fill="#111" d="M144 167l-14-64q-12-31 10-50l-17-4q35-43 70-32 22-21 51-10l-6 10q51-17 68 17 44 6 21 94l-12 35-8-49q-20-14-21-41-23 32-79 35l12-17q-24 18-53 19l-9 36-10-11z"/>
+<path fill="none" stroke="#555" stroke-width="3" d="M165 55q30-30 63-26m-41 38q27-24 59-27"/>
+<path fill="none" stroke-width="13" d="M130 147Q120 17 231 17t101 130"/>
+<path fill="none" stroke="#aaa" stroke-width="3" d="M126 121Q130 22 221 14"/>
+<use href="#ear"/><use href="#ear" transform="translate(460) scale(-1 1)"/>
+<path d="M172 129q14-9 27-4m62 0q14-4 27 4M151 149l13 5m134 0 12-5m-89 6q10-6 18 0" fill="none"/>
+<g fill="#fff" stroke-width="6"><circle cx="191" cy="159" r="30"/><circle cx="269" cy="159" r="30"/></g>
+<ellipse cx="196" cy="158" rx="3" ry="7"/><ellipse cx="264" cy="158" rx="3" ry="7"/>
+<path d="M230 166l-6 22 9 1m-22 19q21 17 40-1" fill="none" stroke-width="4"/>
+<path d="M177 195l-4 5m13-5-4 6m101-6-4 5m13-5-4 6" stroke="#ff4d18" stroke-width="3"/>
+</g>
+<path fill="url(#s)" d="M111 253q21-39 123 50 93-83 112-51l-20 33-96 52-98-56z"/>
+<path stroke="#666" stroke-width="3" fill="none" d="M114 256q51 19 110 66m108-64-86 54M74 327l35 57m274-57-33 57"/>
+<path stroke="#ddd" stroke-width="5" d="M179 303l-8 98m110-98 9 98"/>
+<path fill="#ff4d18" stroke="none" d="M309 343q5-21 23-17t13 25q-4 17-22 14t-14-22"/>
+<text x="314" y="351" font-family="Arial" font-size="18" font-weight="900" fill="white" stroke="none" transform="rotate(9 327 345)">BB</text>
+</g></svg>
